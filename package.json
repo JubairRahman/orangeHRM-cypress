@@ -1,0 +1,22 @@
+
+{
+  "name": "orangehrm-cypress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:headless": "cypress run --browser chrome",
+    "report:merge": "npx mochawesome-merge cypress/results/*.json > cypress/results/mochawesome.json",
+    "report:generate": "npx marge cypress/results/mochawesome.json -f report -o cypress/results/report"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.0.0",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.1.1"
+  }
+}

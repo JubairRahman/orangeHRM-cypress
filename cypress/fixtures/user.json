@@ -1,0 +1,12 @@
+{
+  "admin": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "leave": {
+    "type": "CAN - Personal",
+    "from": "2025-11-10",
+    "to": "2025-11-12",
+    "comment": "Personal work leave"
+  }
+}
